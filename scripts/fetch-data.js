@@ -7,7 +7,7 @@ const USERNAME = process.env.GH_USERNAME || 'mertcetn';
 const START_YEAR = parseInt(process.env.START_YEAR || '2020', 10);
 
 if (!GH_TOKEN) {
-  console.error('ERROR: GH_TOKEN or GITHUB_TOKEN environment variable is required.');
+  console.error('ERROR: No GitHub token received. Set the github_token action input to a valid Actions secret (e.g. secrets.PAT_TOKEN), or omit the input to use the default github.token. For local runs, set GH_TOKEN or GITHUB_TOKEN.');
   process.exit(1);
 }
 
